@@ -1,16 +1,26 @@
-# facna
+# Facna
 
-A new Flutter project.
+**Facna** is a mobile application built with Flutter to help students and professors at the **Faculty of Sciences of Gafsa** stay connected. It centralizes courses, schedules, and important updates in a user-friendly interface.
 
-## Getting Started
+---
 
-This project is a starting point for a Flutter application.
+## Features
+- View courses and schedules
+- Receive important notifications and updates
+- Cross-platform (iOS & Android)
+- Simple and intuitive user interface
 
-A few resources to get you started if this is your first Flutter project:
+---
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+## Tech Stack
+- **Flutter** (Frontend & Mobile Development)
+- **Dart** (Programming Language)
+- Optional: Firebase or local storage for future updates
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+---
+
+## Installation
+
+1. Clone the repository:
+```bash
+git clone https://github.com/NouranBenassi/Facna.git
